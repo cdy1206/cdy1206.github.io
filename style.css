@@ -167,6 +167,27 @@ a:focus-visible {
   text-wrap: pretty;
 }
 
+.experience {
+  display: grid;
+  gap: 7px;
+  margin: 13px 0 0;
+}
+
+.experience div {
+  display: grid;
+  grid-template-columns: 135px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 12px;
+}
+
+.experience dt {
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.experience dd { margin: 0; }
+
 .projects { margin-top: 36px; }
 
 .project-list {
@@ -301,6 +322,8 @@ a:focus-visible {
 }
 
 @media (max-width: 470px) {
+  .experience div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+
   .project {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "copy" "image";
