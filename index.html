@@ -3,131 +3,94 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f8f3">
-  <meta name="description" content="dychen 的 AI 学习工具作品集。用视频学习笔记、交互式课件和费曼式精讲来采集、整理与理解技术内容。">
+  <meta name="theme-color" content="#fcfcfa">
+  <meta name="description" content="dychen 的个人作品站。浏览视频学习笔记、交互式课件与费曼技术精讲。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="dychen · AI 学习工具">
-  <meta property="og:description" content="采集、整理与理解技术内容。查看学习工具和交互式示例。">
+  <meta property="og:title" content="dychen · 个人作品站">
+  <meta property="og:description" content="面向开发者的 AI 学习工具与交互演示。">
   <meta property="og:url" content="https://cdy1206.github.io/">
   <meta property="og:image" content="https://cdy1206.github.io/assets/deck-preview.webp">
   <meta property="og:image:alt" content="对比录屏画面与裁切后的 HTML 课件">
-  <title>dychen · AI 学习工具</title>
+  <title>dychen · 个人作品站</title>
+  <link rel="canonical" href="https://cdy1206.github.io/">
+  <link rel="icon" href="assets/avatar.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="./" aria-label="dychen 首页"><span class="wordmark__mark" aria-hidden="true"></span>dychen</a>
+      <a class="wordmark" href="./" aria-label="dychen 首页">dychen</a>
       <nav class="site-nav" aria-label="站点导航">
-        <a href="#projects">作品</a>
         <a href="#about">关于</a>
-        <a class="nav-github" href="https://github.com/cdy1206">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="#projects">作品</a>
+        <a href="#video-to-html">在线演示</a>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="wrap" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">AI 学习工具</p>
-        <h1 id="hero-title">把技术内容整理成<br>可回看的学习资料<span class="hero-period">。</span></h1>
-        <p class="hero-lead">从长视频和技术资料里整理出可检索的笔记、可翻页的课件，以及带图解和自测的讲义。</p>
-        <a class="button button--dark" href="#projects">浏览作品 <span aria-hidden="true">↓</span></a>
-      </div>
-
-      <nav class="workflow" aria-label="按学习环节浏览作品">
-        <p class="workflow-title">学习流程</p>
-        <ol>
-          <li>
-            <a href="#video-study">
-              <span class="workflow-node" aria-hidden="true"></span>
-              <span class="workflow-copy"><strong>采集</strong><small>从视频提取字幕、章节和关键画面</small></span>
-              <span class="workflow-arrow" aria-hidden="true">↘</span>
-            </a>
-          </li>
-          <li>
-            <a href="#video-to-html">
-              <span class="workflow-node" aria-hidden="true"></span>
-              <span class="workflow-copy"><strong>整理</strong><small>把原演示整理成可翻页课件</small></span>
-              <span class="workflow-arrow" aria-hidden="true">↘</span>
-            </a>
-          </li>
-          <li>
-            <a href="#feynman">
-              <span class="workflow-node" aria-hidden="true"></span>
-              <span class="workflow-copy"><strong>理解</strong><small>拆解技术机制，再用问题检验理解</small></span>
-              <span class="workflow-arrow" aria-hidden="true">↘</span>
-            </a>
-          </li>
-        </ol>
-      </nav>
-    </section>
-
-    <section id="projects" class="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">作品</h2>
-      </div>
-
-      <div class="project-grid">
-        <article id="video-study" class="project project--lead" aria-labelledby="video-study-title">
-          <div class="project-copy">
-            <p class="project-kind">开源 Skill</p>
-            <h3 id="video-study-title">视频学习流水线</h3>
-            <p class="project-description">把 B 站和 YouTube 视频整理成可搜索的图文笔记。遇到重要内容，从笔记直接跳回原片对应位置。</p>
-            <p class="project-formats">HTML 图文笔记 <span aria-hidden="true">·</span> PDF <span aria-hidden="true">·</span> 网页演示</p>
-            <a class="project-link" href="https://github.com/cdy1206/video-study-pipeline">查看源码与用法 <span aria-hidden="true">↗</span></a>
-          </div>
-          <figure class="project-figure figure--study">
-            <img src="assets/video-study-preview.webp" width="1440" height="960" alt="视频学习笔记实际界面，左侧是章节目录，正文内嵌可回看的原片片段" decoding="async">
-            <figcaption>图文笔记实际界面</figcaption>
-          </figure>
-        </article>
-
-        <article id="video-to-html" class="project project--compact" aria-labelledby="video-to-html-title">
-          <div class="project-copy">
-            <p class="project-kind">互动示例</p>
-            <h3 id="video-to-html-title">视频原演示转 HTML</h3>
-            <p class="project-description">从讲解视频提取课件画面，保留原来的页序和分步内容，整理成可以点击推进的 HTML。</p>
-            <a class="project-link" href="demos/video-to-html-deck.html">打开交互示例 <span aria-hidden="true">↗</span></a>
-          </div>
-          <figure class="project-figure figure--deck">
-            <img src="assets/deck-preview.webp" width="880" height="495" alt="课件示例对比裁切前后的画面，左侧录屏含讲者和字幕，右侧保留原页标题与图表" loading="lazy" decoding="async">
-            <figcaption>可翻页的 HTML 课件</figcaption>
-          </figure>
-        </article>
-
-        <article id="feynman" class="project project--compact" aria-labelledby="feynman-title">
-          <div class="project-copy">
-            <p class="project-kind">教学 Skill</p>
-            <h3 id="feynman-title">费曼技术精讲</h3>
-            <p class="project-description">把大模型、后端和 Agent 的长文或源码笔记，按技术机制拆成配有图解和自测题的讲义。</p>
-            <a class="project-link" href="https://github.com/cdy1206/tech-feynman-tutor">查看源码与用法 <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="tutor-example" aria-label="费曼式讲义示例">
-            <p class="example-label">教学示例 · 缓存击穿</p>
-            <p class="example-question">一个热点键失效，会发生什么？</p>
-            <ol class="causal-chain" aria-label="缓存击穿的因果关系">
-              <li>热点键失效</li>
-              <li>请求并发回源</li>
-              <li>数据库压力上升</li>
-            </ol>
-            <p class="example-test"><span>自测</span> 怎样把多次回源合并成一次？</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="about" class="about" aria-labelledby="about-title">
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="identity">
+      <img class="avatar" src="assets/avatar.webp" width="400" height="400" alt="dychen 的 GitHub 头像">
       <div>
-        <h2 id="about-title">关于 dychen</h2>
-        <p>我把自己在学技术时反复做的事，整理成可以复用的工具和 Skill。</p>
+        <h1>dychen</h1>
+        <p class="handle">@cdy1206</p>
+        <nav class="profile-links" aria-label="个人链接">
+          <a href="https://github.com/cdy1206">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://space.bilibili.com/27134600">B 站 <span aria-hidden="true">↗</span></a>
+        </nav>
       </div>
-      <nav class="about-links" aria-label="了解更多">
-        <a href="https://github.com/cdy1206">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://space.bilibili.com/27134600">B 站空间 <span aria-hidden="true">↗</span></a>
-      </nav>
-    </section>
+    </div>
+
+    <div class="main-column">
+      <section id="about" class="about" aria-labelledby="about-title">
+        <h2 id="about-title">关于我</h2>
+        <p>我在做面向开发者的 AI 学习工具。我把长视频、录屏和技术资料整理成可检索的笔记、可翻页的课件，以及带图解和自测的讲义。</p>
+      </section>
+
+      <section id="projects" class="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">精选作品</h2>
+        <div class="project-list">
+          <article id="video-study" class="project" aria-labelledby="video-study-title">
+            <div class="project-copy">
+              <h3 id="video-study-title">Video Study Pipeline</h3>
+              <p>把 B 站和 YouTube 视频整理成可搜索的图文笔记，按时间点跳回原片，也可导出 PDF 或网页演示。</p>
+              <a class="project-link" href="https://github.com/cdy1206/video-study-pipeline" aria-label="查看 Video Study Pipeline 的源码与用法">源码与用法 <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="project-preview">
+              <img src="assets/video-study-preview.webp" width="1440" height="960" alt="视频学习笔记的实际界面，左侧是章节目录" decoding="async">
+            </figure>
+          </article>
+
+          <article id="video-to-html" class="project" aria-labelledby="video-to-html-title">
+            <div class="project-copy">
+              <h3 id="video-to-html-title">视频原演示转 HTML</h3>
+              <p>把录屏里的 PPT 还原成可翻页的 HTML，保留原页顺序、逐步出现的画面和可点击链接。</p>
+              <a class="project-link project-link--demo" href="demos/video-to-html-deck.html">打开交互演示 <span aria-hidden="true">→</span></a>
+            </div>
+            <figure class="project-preview project-preview--demo">
+              <img src="assets/deck-preview.webp" width="880" height="495" alt="自制示例对比录屏原始画面和还原后的 HTML 课件" decoding="async" loading="lazy">
+            </figure>
+          </article>
+
+          <article id="feynman" class="project" aria-labelledby="feynman-title">
+            <div class="project-copy">
+              <h3 id="feynman-title">Tech Feynman Tutor</h3>
+              <p>用费曼式讲解拆解大模型、后端系统和 AI Agent 的技术材料，配上图解和随堂自测。</p>
+              <a class="project-link" href="https://github.com/cdy1206/tech-feynman-tutor" aria-label="查看 Tech Feynman Tutor 的源码与用法">源码与用法 <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="project-preview lesson-preview">
+              <figcaption>教学示例 · 缓存击穿</figcaption>
+              <ol class="lesson-flow">
+                <li>热点键失效</li>
+                <li>请求并发回源</li>
+                <li>数据库压力上升</li>
+              </ol>
+            </figure>
+          </article>
+        </div>
+      </section>
+    </div>
   </main>
 </body>
 </html>
